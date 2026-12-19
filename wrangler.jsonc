@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "youpi-pg",
+  "main": "cloudflare-worker.mjs",
+  "compatibility_date": "2026-12-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "containers": [
+    {
+      "class_name": "YouPIContainer",
+      "scheduling_policy": "durable_object",
+      "images": { "base": { "dockerfile": "./Dockerfile" } }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "class_name": "YouPIContainer",
+        "name": "YOUPI_CONTAINER"
+      }
+    ]
+  },
+  "exports": {
+    "YouPIContainer": {
+      "type": "durable-object",
+      "storage": "sqlite"
+    }
+  }
+}

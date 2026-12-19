@@ -677,5 +677,3 @@ See [`LICENSE`](LICENSE) for the actual license terms. A license to use the code
 ⭐ **Contributions and feedback are welcome.**
 
 </div>
-#   S A Q V E N - U P I  
- 

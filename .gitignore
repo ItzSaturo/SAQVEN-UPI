@@ -79,7 +79,5 @@ TRACKER.md
 .gradle/
 build/
 
-assets/*.mp4
-
 .git-backup/
 assets/*.mp4
